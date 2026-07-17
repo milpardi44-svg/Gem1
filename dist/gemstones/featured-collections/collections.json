@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "Agate",
+    "slug": "agate",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "2",
+    "name": "Amatista",
+    "slug": "amatista",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "3",
+    "name": "Crystal Collection",
+    "slug": "crystal-collection",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "4",
+    "name": "Jasper",
+    "slug": "jasper",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "5",
+    "name": "Labradorite",
+    "slug": "labradorite",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "6",
+    "name": "Moonstone",
+    "slug": "moonstone",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "7",
+    "name": "Onyx",
+    "slug": "onyx",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "8",
+    "name": "Opal",
+    "slug": "opal",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "9",
+    "name": "Quartz",
+    "slug": "quartz",
+    "description": null,
+    "image_url": null
+  },
+  {
+    "id": "10",
+    "name": "Turquoise",
+    "slug": "turquoise",
+    "description": null,
+    "image_url": null
+  }
+]
